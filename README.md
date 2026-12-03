@@ -1,4 +1,4 @@
-# 🟢 Projetos Back-End Node.js
+# Projetos Back-End Node.js
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -14,13 +14,13 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
-**Projetos práticos dos meus estudos de back-end com Node.js**: da leitura de arquivos pela linha de comando até uma API REST com Express e MongoDB.
+**Projetos de back-end com Node.js**: da leitura de arquivos pela linha de comando até uma API REST com Express e MongoDB.
 
-Cada projeto fica em sua própria pasta, com `package.json` e README próprios. Este README é o ponto de entrada: mostra o que cada um faz e como rodá-los.
+Cada projeto fica em sua própria pasta, com `package.json` e README próprios.
 
 ---
 
-## 📦 Projetos
+## Projetos
 
 | # | Projeto | O que faz | Principais tecnologias |
 | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Cada projeto fica em sua própria pasta, com `package.json` e README próprios. 
 - Cria a pasta de destino se ela não existir e salva só os parágrafos com palavras repetidas
 - Erros como arquivo inexistente viram mensagens amigáveis, com código de saída diferente de zero
 
-➡️ [README do projeto](01-Node.js-Biblioteca/README.md)
+[README do projeto](01-Node.js-Biblioteca/README.md)
 
 ### 02 · API Livraria
 
@@ -44,13 +44,11 @@ Cada projeto fica em sua própria pasta, com `package.json` e README próprios. 
 - **Erros padronizados** em JSON (`400`, `404`, `500`)
 - Coleção do **Postman** pronta para testar todas as rotas
 
-➡️ [README do projeto](02-Node.js-API-Rest-MongoDB/API-Node-MongoDB/README.md)
+[README do projeto](02-Node.js-API-Rest-MongoDB/API-Node-MongoDB/README.md)
 
 ---
 
-## 🧠 Destaques técnicos
-
-Algumas decisões que valem a leitura do código:
+## Destaques técnicos
 
 - **ES Modules nos dois projetos.** `import`/`export` nativos e `top-level await` na CLI (`await program.parseAsync()`). A versão da CLI é lida do próprio `package.json`, então `--version` nunca fica desatualizado.
 - **Contagem de palavras com funções pequenas e puras** (`01-Node.js-Biblioteca/src/index.js`). A limpeza usa a regex Unicode `\p{L}\p{N}`, então acentos (`informação`, `você`) não são tratados como pontuação.
@@ -61,7 +59,7 @@ Algumas decisões que valem a leitura do código:
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 | 01 · Biblioteca (CLI) | 02 · API Livraria |
 | --- | --- |
@@ -75,7 +73,7 @@ Algumas decisões que valem a leitura do código:
 
 ---
 
-## 🚀 Como rodar localmente
+## Como rodar localmente
 
 Pré-requisitos: **Node.js 22.12+** (a versão mínima da CLI; a API roda a partir da 18.18) e **Git**. Para a API, também um banco **MongoDB** (local ou no [MongoDB Atlas](https://www.mongodb.com/atlas)).
 
@@ -116,7 +114,7 @@ A API sobe em `http://localhost:3000`. As rotas, os parâmetros de busca e os ex
 
 ---
 
-## 🧱 Estrutura
+## Estrutura
 
 ```
 Projetos-Back-end-Node.js/
@@ -145,30 +143,20 @@ Projetos-Back-end-Node.js/
 
 ---
 
-## 🧪 Testes
+## Testes
 
 - **API Livraria:** a coleção do Postman em `postman/` testa todas as rotas, cria os próprios dados e os apaga no final. Pode ser rodada no Postman (**Run collection**) ou no terminal com o Newman.
 - **Biblioteca:** os textos em `arquivos/` servem como entrada de exemplo; a saída esperada de `texto-web.txt` está no README do projeto.
 
 ---
 
-## 📈 Próximos passos
+## Créditos
 
-- [ ] Testes automatizados (Jest) para a contagem de palavras e para os controllers da API
-- [ ] GitHub Actions rodando lint e testes a cada push
-- [ ] Autenticação com JWT na API
-- [ ] Documentação da API com Swagger / OpenAPI
-- [ ] `docker compose` para subir a API junto com o MongoDB
+Projetos desenvolvidos a partir da formação de Node.js da [Alura](https://www.alura.com.br/).
 
 ---
 
-## 📚 Contexto
-
-Os projetos nasceram durante a formação de Node.js da [Alura](https://www.alura.com.br/). Depois dos cursos, revisei o código: suporte a Unicode na limpeza das palavras, criação automática da pasta de destino, tratamento de JSON malformado e de parâmetros de paginação inválidos, ESLint, coleção do Postman e a documentação de cada projeto.
-
----
-
-## 👤 Autor
+## Autor
 
 **Fredson Gomes**
 

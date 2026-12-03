@@ -64,13 +64,6 @@ Controlar um acervo de livros em planilhas ou anotações soltas leva a dados du
 - [Git](https://git-scm.com/)
 - Um banco **MongoDB**: um cluster gratuito no [MongoDB Atlas](https://www.mongodb.com/atlas) ou o MongoDB instalado na sua máquina
 
-Confira as versões instaladas:
-
-```bash
-node -v
-npm -v
-```
-
 ### Clonagem do repositório
 
 ```bash

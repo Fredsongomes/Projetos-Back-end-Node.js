@@ -5,7 +5,6 @@ async function paginar(req, res, next) {
   try {
     let { limite = 5, pagina = 1, ordenacao = "_id:-1" } = req.query;
 
-    // sem direção informada, ordena de forma crescente
     let [campoOrdenacao, ordem = 1] = ordenacao.split(":");
 
     limite = parseInt(limite);

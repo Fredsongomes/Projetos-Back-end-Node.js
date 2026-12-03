@@ -10,7 +10,6 @@ db.once("open", () => {
 });
 
 const app = express();
-// query string só com textos, sem objetos aninhados que virariam operadores do MongoDB
 app.set("query parser", "simple");
 app.use(express.json());
 routes(app);

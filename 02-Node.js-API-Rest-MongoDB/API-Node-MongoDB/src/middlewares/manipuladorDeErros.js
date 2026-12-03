@@ -15,7 +15,6 @@ function manipuladorDeErros(erro, req, res, next) {
     erro.enviarResposta(res);
 
   } else if (erro.type === "entity.parse.failed") {
-    // corpo da requisição com JSON malformado
     new RequisicaoIncorreta().enviarResposta(res);
 
   } else {

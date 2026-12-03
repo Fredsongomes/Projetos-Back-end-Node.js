@@ -108,14 +108,11 @@ async function processaBusca(parametros) {
   let busca = {};
 
   if (editora) busca.editora = editora;
-  // escapa caracteres especiais para o título ser buscado como texto literal
   if (titulo) busca.titulo = { $regex: escaparRegex(titulo), $options: "i" };
 
   if (minPaginas || maxPaginas) busca.numeroPaginas = {};
 
-  // gte = Greater Than or Equal = Maior ou igual que
   if (minPaginas) busca.numeroPaginas.$gte = minPaginas;
-  // lte = Less Than or Equal = Menor ou igual que
   if (maxPaginas) busca.numeroPaginas.$lte = maxPaginas;
 
   if (nomeAutor) {
